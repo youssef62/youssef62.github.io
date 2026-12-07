@@ -5,8 +5,6 @@ title: "Youssef Boughizane"
 
 Msc in CS @ EPFL, Lausanne, Switzerland. 
 
-I’m interested in ML systems. I’ve worked on post-training optimization and inference at [Swiss AI](https://www.swiss-ai.org/), and on inference at [Lyceum](https://lyceum.technology/).
-
 * [LinkedIn](https://linkedin.com/in/youssef-boughizane-086247163) 
 * [GitHub](https://github.com/youssef62)
 
