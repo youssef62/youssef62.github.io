@@ -5,6 +5,8 @@ title: "Youssef Boughizane"
 
 Msc in CS @ EPFL, Lausanne, Switzerland. 
 
+I work on inference at [Lyceum](https://lyceum.technology/). I previously worked on post-training and inference at [Swiss AI](https://www.swiss-ai.org/).
+
 * [LinkedIn](https://linkedin.com/in/youssef-boughizane-086247163) 
 * [GitHub](https://github.com/youssef62)
 
